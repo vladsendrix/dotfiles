@@ -1,0 +1,8 @@
+*.bak
+*.backup
+*.save
+*~
+.DS_Store
+node_modules/
+fish_variables
+.dotfiles-backup/
