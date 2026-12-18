@@ -1,0 +1,13 @@
+[Default Applications]
+x-scheme-handler/mailto=userapp-Thunderbird-3V9PQ3.desktop
+message/rfc822=userapp-Thunderbird-3V9PQ3.desktop
+x-scheme-handler/mid=userapp-Thunderbird-3V9PQ3.desktop
+x-scheme-handler/net.thunderbird=userapp-Thunderbird-MW20Q3.desktop
+x-scheme-handler/mailspring=Mailspring.desktop
+x-scheme-handler/stirlingpdf=Stirling-PDF-handler.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+
+[Added Associations]
+x-scheme-handler/mailto=userapp-Thunderbird-3V9PQ3.desktop;
+x-scheme-handler/mid=userapp-Thunderbird-3V9PQ3.desktop;
+x-scheme-handler/net.thunderbird=userapp-Thunderbird-MW20Q3.desktop;

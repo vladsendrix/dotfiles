@@ -1,0 +1,21 @@
+// ────────────── Output Configuration ──────────────
+// You can run `niri msg outputs` to get the correct name for your displays.
+// You will have to remove "/-" and edit it before it takes effect.
+// https://github.com/YaLTeR/niri/wiki/Configuration:-Outputs
+
+output "HDMI-A-1" {
+    // Fujitsu Monitor (Top)
+    mode "1920x1080@119.982"
+    scale 1.0
+    position x=0 y=0
+    variable-refresh-rate on-demand=true
+}
+
+output "eDP-1" {
+    // Laptop Screen (Bottom)
+    mode "1920x1080@120.213"
+    scale 1.25
+    position x=0 y=1080
+    focus-at-startup
+    variable-refresh-rate on-demand=true
+}
