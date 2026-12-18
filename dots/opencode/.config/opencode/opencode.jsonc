@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "rea": {
+      "type": "local",
+      "command": [
+        "/usr/bin/node",
+        "/home/vlad/.bun/install/cache/.bunx-1000/rea-agents@latest/node_modules/.bin/rea",
+        "mcp"
+      ],
+      "enabled": true
+    }
+  }
+}
