@@ -25,5 +25,6 @@ if command -v flatpak >/dev/null 2>&1; then
     flatpak_count="$(wc -l < "$PKG_DIR/flatpak.txt")"
     echo "Exported $flatpak_count Flatpak apps -> packages/flatpak.txt"
 else
-    echo "flatpak not installed; skipping packages/flatpak.txt"
+    : > "$PKG_DIR/flatpak.txt"
+    echo "flatpak not installed; cleared packages/flatpak.txt"
 fi

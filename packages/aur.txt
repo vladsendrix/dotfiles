@@ -1,15 +1,2 @@
-ai.storyteller.anicraft
-ai.storyteller.craft-anything
-ai.storyteller.deckcraft
-ai.storyteller.gridcraft
-ai.storyteller.lightcraft
-ai.storyteller.photocraft
-ai.storyteller.vectorcraft
-artcraft-launcher
-idescriptor
-iloader-bin
-ocrmypdf
 otf-monocraft
-rustdesk-bin
-stripe-cli-bin
-zapfast-bin
+tailremote-bin

@@ -1,3 +1,0 @@
-ai.storyteller.pdfcraft
-ai.storyteller.wordcraft
-io.github.billsecond.mailcraft
